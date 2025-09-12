@@ -107,9 +107,7 @@
                 <version>3.1.2</version>
                 <configuration>
                     <groups>
-                        Action_Regression,
-                        CreditCards_Regression,
-                        AlertTest_Regression
+                        Booking_Regression
                     </groups>
                 </configuration>
             </plugin>
