@@ -39,9 +39,9 @@ public class APIBase {
         return response;
     }
 
-    public Response put (String endpoint, Object body, String token){
-        Response response = given().contentType(ContentType.JSON).accept(ContentType.JSON).cookie("token", token).body(body).when().log().all().put(baseURL+endpoint);
-        return response;
+    public Response put(String endpoint, Object body, String token){
+        Response response = given().contentType("application/json").accept("application/json").cookie("token",token).body(body).when().log().all().put(baseURL+endpoint);
+        return  response;
     }
 
     public Response delete (String endpoint, String token){
